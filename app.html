@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setrex — Hindi Voice Assistant for Android</title>
+<meta name="description" content="Setrex is a hands-free voice assistant for Android that understands Hindi, Hinglish and English.">
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#F4F7F5; color:#14221C; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; line-height:1.65; }
+  .wrap { max-width:900px; margin:0 auto; padding:0 20px; }
+  header { background:#0E7C5B; color:#fff; padding:18px 0; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .brand { font-size:20px; font-weight:800; letter-spacing:.2px; }
+  nav a { color:#EAF7F1; text-decoration:none; margin-left:16px; font-size:14px; }
+  nav a:first-child { margin-left:0; }
+  .hero { padding:52px 0 30px; text-align:center; }
+  .badge { display:inline-block; background:#E2F3EC; color:#0E7C5B; font-size:12px; font-weight:700; padding:6px 12px; border-radius:999px; margin-bottom:14px; }
+  h1 { font-size:36px; line-height:1.15; margin:0 0 12px; }
+  .lead { font-size:17px; color:#3D4E45; max-width:620px; margin:0 auto 22px; }
+  .cta { display:inline-block; background:#0E7C5B; color:#fff; font-weight:700; text-decoration:none; padding:13px 24px; border-radius:12px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; padding:26px 0 10px; }
+  .card { background:#fff; border:1px solid #DCE7E1; border-radius:16px; padding:22px; box-shadow:0 6px 24px rgba(14,124,91,.06); }
+  .card h2 { font-size:17px; margin:0 0 8px; color:#0E7C5B; }
+  .card p, .card li { font-size:14.5px; color:#2B3B33; margin:0 0 8px; }
+  ul { margin:0; padding-left:20px; }
+  section { padding:22px 0; }
+  h2.sec { font-size:24px; margin:0 0 10px; }
+  .price { display:flex; align-items:baseline; gap:10px; margin:8px 0 10px; }
+  .price strong { font-size:38px; color:#0E7C5B; }
+  .price span { color:#5B6B63; font-size:15px; }
+  .note { background:#EEF7F3; border-left:4px solid #0E7C5B; border-radius:8px; padding:12px 14px; font-size:14px; margin:14px 0; }
+  a { color:#0E7C5B; }
+  footer { margin-top:26px; padding:24px 0 40px; border-top:1px solid #DCE7E1; color:#5B6B63; font-size:13.5px; }
+  footer a { margin-right:14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">Setrex</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="https://himanshuhk9.github.io/setrex-privacy/">Privacy</a>
+      <a href="https://himanshuhk9.github.io/setrex-privacy/terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="badge">Android App · Voice Assistant</div>
+    <h1>Setrex — Hindi Voice Assistant</h1>
+    <p class="lead">Just say “Hey Setrex” or “Hey Jarvis” and your phone listens. Setrex is a hands-free voice assistant for Android that understands Hindi, Hinglish and English — calls, WhatsApp, apps, music, reminders, phone settings and screen help.</p>
+    <a class="cta" href="#pricing">See pricing</a>
+  </section>
+
+  <section id="features">
+    <h2 class="sec">What Setrex can do</h2>
+    <div class="cards">
+      <div class="card">
+        <h2>Calls &amp; WhatsApp</h2>
+        <p>Call contacts, answer or end calls, send WhatsApp messages and replies, and read your latest WhatsApp message. OTP codes are never spoken aloud.</p>
+      </div>
+      <div class="card">
+        <h2>Apps &amp; phone controls</h2>
+        <p>Open or close apps, torch, brightness, volume, silent/vibrate/DND, Wi-Fi, Bluetooth, hotspot and settings — with your voice.</p>
+      </div>
+      <div class="card">
+        <h2>Music, YouTube &amp; helpers</h2>
+        <p>Play or search YouTube videos, control music, set alarms, timers and reminders, and do quick calculations.</p>
+      </div>
+      <div class="card">
+        <h2>Offline-first + optional AI</h2>
+        <p>Common commands are processed on your phone by an offline parser. For open-ended questions you can add your own OpenAI-compatible API base URL, model and API key.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2 class="sec">Pricing</h2>
+    <div class="cards">
+      <div class="card">
+        <h2>Voice commands — Free</h2>
+        <p>Wake word, calls, WhatsApp, apps, media, alarms, timers, reminders and phone controls are free to use.</p>
+      </div>
+      <div class="card">
+        <h2>Setrex Subscription — ₹5 / 30 days</h2>
+        <div class="price"><strong>₹5</strong><span>for 30 days</span></div>
+        <p>Unlocks:</p>
+        <ul>
+          <li>Screen Share — Setrex can see your screen to help with captions, reels and screen questions</li>
+          <li>AI settings — save your API base URL, model and API key for AI fallback</li>
+        </ul>
+        <p>Manual renewal. No auto-debit, no recurring charge and no saved mandate. After 30 days the paid features lock unless you pay ₹5 again.</p>
+      </div>
+    </div>
+    <div class="note">Payments are processed securely by Razorpay through a payment link shown inside the Setrex Android app. Setrex does not store your card, UPI or bank details.</div>
+  </section>
+
+  <section id="cancellation">
+    <h2 class="sec">Cancellation &amp; Refund Policy</h2>
+    <p>The ₹5 subscription is a one-time payment for 30 days with <strong>no auto-debit and no recurring billing</strong>. You can cancel anytime simply by not renewing — the subscription ends automatically after 30 days without any further charge. If a payment fails, is deducted twice, or you face a billing issue, contact us with the payment details and we will help resolve or refund the affected amount. Digital access already used may not be refundable.</p>
+  </section>
+
+  <section id="privacy">
+    <h2 class="sec">Privacy &amp; Data</h2>
+    <p>Setrex works mostly on your phone. We do not sell or share your personal data, and the app does not ask for file or storage permissions. Read the full <a href="https://himanshuhk9.github.io/setrex-privacy/">Privacy Policy</a> and <a href="https://himanshuhk9.github.io/setrex-privacy/terms.html">Terms of Use</a>.</p>
+  </section>
+
+  <section id="contact">
+    <h2 class="sec">Contact</h2>
+    <p>Setrex is developed by Himanshu Kumar. For support, billing questions or feedback, reach us at <a href="https://github.com/Himanshuhk9">github.com/Himanshuhk9</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    © 2026 Setrex · <a href="https://himanshuhk9.github.io/setrex-privacy/">Privacy Policy</a><a href="https://himanshuhk9.github.io/setrex-privacy/terms.html">Terms of Use</a>
+  </div>
+</footer>
+</body>
+</html>
